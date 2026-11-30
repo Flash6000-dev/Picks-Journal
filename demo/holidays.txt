@@ -1,0 +1,4 @@
+# EXAMPLE holiday list for the demo only. These dates are made up and are not a real exchange holiday list.
+2024-02-14  # EXAMPLE only
+2024-04-10  # EXAMPLE only
+2024-06-12  # EXAMPLE only

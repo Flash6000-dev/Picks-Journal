@@ -1,0 +1,14 @@
+{
+  "_note": "Example rates; check the current rates. Edit the numbers, then pass this file with --costs, or save it as costs.json in your data folder. 'pct' values are percentages: 0.1 means 0.1%.",
+  "brokerage_pct": 0.0,
+  "stt_buy_pct": 0.1,
+  "stt_sell_pct": 0.1,
+  "exchange_txn_pct": 0.00307,
+  "regulator_fee_per_10_million": 10.0,
+  "stamp_buy_pct": 0.015,
+  "gst_pct": 18.0,
+  "dp_charge_before_gst": 13.0,
+  "dp_gst_pct": 18.0,
+  "short_term_tax_pct": 20.0,
+  "short_term_days": 365
+}

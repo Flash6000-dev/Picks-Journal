@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "picks-journal"
+version = "0.1.0"
+description = "A personal, append-only journal of stock picks, measured against a benchmark with no hindsight."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+picks-journal = "picks_journal.cli:main"
+
+[tool.setuptools]
+packages = ["picks_journal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
