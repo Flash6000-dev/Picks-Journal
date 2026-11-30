@@ -1,6 +1,6 @@
 # picks-journal
 
-[![tests](../../actions/workflows/tests.yml/badge.svg)](../../actions/workflows/tests.yml)
+[![tests](https://github.com/Flash6000-dev/Picks-Journal/actions/workflows/tests.yml/badge.svg)](https://github.com/Flash6000-dev/Picks-Journal/actions/workflows/tests.yml)
 
 A personal record-keeping tool. It does not recommend stocks. Not investment advice.
 
